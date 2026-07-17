@@ -1,0 +1,32 @@
+John Doe
+Email: john.doe@email.com | Phone: +91-98765-43210 | LinkedIn: linkedin.com/in/johndoe
+Location: Bangalore, India
+
+SUMMARY
+AI Engineer with 3+ years of experience building LLM applications, RAG pipelines, and production FastAPI services.
+Skilled in LangChain, LangGraph, Python, and vector search with FAISS. Passionate about agentic workflows and ATS-friendly automation.
+
+SKILLS
+Python, FastAPI, LangChain, LangGraph, OpenAI API, Gemini, FAISS, RAG, Embeddings,
+PostgreSQL, SQLAlchemy, Docker, Git, Streamlit, REST APIs, Prompt Engineering,
+scikit-learn, pandas, numpy, NLP, Transformers, Hugging Face
+
+EXPERIENCE
+AI Engineer | TechNova Pvt Ltd | Jan 2023 – Present
+- Built multi-agent LangGraph pipelines for document Q&A reducing support response time by 40%
+- Designed RAG system with FAISS embeddings over 50k internal docs; improved retrieval precision by 25%
+- Deployed FastAPI microservices integrated with OpenAI and Gemini with retry/fallback logic
+- Created Streamlit dashboards for internal evaluation of prompt variants and agent traces
+
+Software Developer | CodeCraft Solutions | Jun 2021 – Dec 2022
+- Developed REST APIs in Python/FastAPI for CRM workflows serving 10k+ monthly active users
+- Implemented PostgreSQL schemas, migrations, and query optimization for reporting endpoints
+- Collaborated in Agile sprints; wrote unit tests with pytest and CI checks on GitHub Actions
+
+EDUCATION
+B.Tech in Computer Science | State University | 2021
+Relevant coursework: Machine Learning, NLP, Databases, Operating Systems
+
+CERTIFICATIONS
+- Deep Learning Specialization (Coursera)
+- AWS Cloud Practitioner

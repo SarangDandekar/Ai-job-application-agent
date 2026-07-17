@@ -1,0 +1,25 @@
+AI Engineer — NovaLabs (Bangalore / Remote)
+
+About the role
+NovaLabs is hiring an AI Engineer to build production-grade LLM agents and RAG systems that power our hiring and productivity products.
+
+Responsibilities
+- Design and implement multi-agent workflows using LangGraph / LangChain
+- Build RAG pipelines with FAISS (or similar vector stores) and evaluate retrieval quality
+- Develop FastAPI backends and Streamlit/internal tools for demos and ops
+- Integrate OpenAI / Gemini APIs with robust error handling and cost controls
+- Store application metadata in PostgreSQL; ensure clean data models and migrations
+- Collaborate with product to ship features end-to-end
+
+Requirements
+- Strong Python skills and experience with LLM application development
+- Hands-on with LangChain or LangGraph agent orchestration
+- Familiarity with embeddings, vector search (FAISS), and RAG patterns
+- Experience with FastAPI, PostgreSQL, and Docker
+- Good written communication for documentation and stakeholder updates
+- Bonus: Streamlit, prompt evaluation, MLOps, CI/CD
+
+Nice to have
+- Experience with email automation / SMTP integrations
+- Knowledge of ATS systems or recruiting tech
+- Contributions to open-source AI tooling
